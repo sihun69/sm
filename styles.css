@@ -337,6 +337,7 @@ details.link-accordion{max-width:none;margin-top:1rem;padding:0;border:1px solid
 .distribution-accordion .accordion-body{padding:.95rem 1.1rem 1.1rem}
 .distribution-accordion .social-grid{margin-top:0}
 .faq-frame{max-width:900px}
+.faq-frame h2{font-size:clamp(1.7rem,3.2vw,2.7rem)}
 .faq-list{display:grid;gap:.65rem;margin-top:1.5rem}
 details.faq-item{max-width:none;margin:0;padding:0;border:1px solid #d3dfcf;border-radius:14px;background:#fff;overflow:hidden}
 .faq-item>summary{display:flex;justify-content:space-between;gap:1rem;align-items:center;padding:.95rem 1.15rem;font-weight:800;font-size:1.03rem;color:#213f2b;list-style:none;cursor:pointer}
