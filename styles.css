@@ -543,3 +543,9 @@ details.faq-item{max-width:none;margin:0;padding:0;border:1px solid #d3dfcf;bord
 .flow-section .flow-why .intro{text-align:center;margin-left:auto;margin-right:auto}
 .flow-section .flow-why .call-note{text-align:center;border-left:1px solid #c9d9c6;border-radius:12px}
 .flow-section .flow-why .call-note strong{display:inline}
+.flow-step{width:100%}
+
+/* 흐름 도식 월 기준 숫자 표기 */
+.flow-step .flow-posts{color:#132b49;font-weight:800;font-size:.92rem;line-height:1.5}
+.flow-step .flow-month-caption{color:#1d5596;font-weight:750;font-size:.84rem;line-height:1.45;margin-top:.45rem}
+.case-note-line{margin-top:.35rem;color:var(--muted);font-size:.92rem;line-height:1.5}
