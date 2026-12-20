@@ -469,3 +469,23 @@ details.faq-item{max-width:none;margin:0;padding:0;border:1px solid #d3dfcf;bord
 /* 히어로 제목 로테이션 (6초 간격, 제목 텍스트만 페이드) */
 @media(prefers-reduced-motion:no-preference){.hero h1.hero-headline{transition:opacity .26s ease}}
 .hero h1.hero-headline.is-fading{opacity:0}
+
+/* 모바일 글씨 한 단계 확대 (≤480px, PC 레이아웃은 그대로) */
+@media(max-width:480px){
+  html{font-size:17.5px}
+  .flow-step h3{font-size:1.02rem}
+  .flow-step p{font-size:.92rem}
+  .flow-branch span{font-size:.8rem}
+  .flow-num{width:1.9rem;height:1.9rem;font-size:.92rem}
+  .flow-schedule{font-size:.96rem}
+  .case-step>strong{font-size:.86rem}
+  .case-value-sub{font-size:.82rem}
+  .case-step .case-note{font-size:.85rem}
+  .case-parts span{font-size:.8rem}
+  .case-result-chip{font-size:.95rem}
+  footer{padding-bottom:calc(6.2rem + env(safe-area-inset-bottom))}
+}
+
+/* 대표 소개: 직접 운영하는 서비스 항목별 한 줄 설명 */
+.maker-products li strong{display:block;font-weight:850;letter-spacing:-.025em}
+.maker-products li span{display:block;margin-top:.2rem;color:var(--muted);font-size:.9rem;font-weight:600;line-height:1.5;letter-spacing:-.01em}
