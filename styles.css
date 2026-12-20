@@ -522,3 +522,24 @@ details.faq-item{max-width:none;margin:0;padding:0;border:1px solid #d3dfcf;bord
 .consult-card{padding:clamp(.95rem,2.4vw,1.35rem)}
 .consult-card .consult-kakao{margin-top:0}
 .consult-card .consult-kakao a{display:inline-block;padding:.35rem .25rem}
+
+.consult-grid-single{grid-template-columns:1fr}
+
+/* 제작·배포 흐름 섹션 가운데 정렬 */
+.flow-section .frame{text-align:center}
+.flow-section .eyebrow,.flow-section h2,.flow-section .intro,.flow-section h3{text-align:center}
+.flow-board{justify-content:center;justify-items:center}
+.flow-step{align-items:center;justify-content:center;text-align:center}
+.flow-step h3,.flow-step p{text-align:center}
+.flow-branch{justify-items:center}
+.flow-branch span{width:100%}
+.flow-schedule{text-align:center;border-left:1px solid #c7d9ec;border-radius:12px}
+.flow-case{text-align:center}
+.flow-case-head{justify-content:center}
+.flow-section .case-flow{justify-content:center;justify-items:center}
+.flow-section .case-step{text-align:center;width:100%}
+.flow-section .case-parts{margin-inline:auto;justify-items:center}
+.flow-section .case-result{justify-content:center}
+.flow-section .flow-why .intro{text-align:center;margin-left:auto;margin-right:auto}
+.flow-section .flow-why .call-note{text-align:center;border-left:1px solid #c9d9c6;border-radius:12px}
+.flow-section .flow-why .call-note strong{display:inline}
