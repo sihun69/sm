@@ -489,3 +489,21 @@ details.faq-item{max-width:none;margin:0;padding:0;border:1px solid #d3dfcf;bord
 /* 대표 소개: 직접 운영하는 서비스 항목별 한 줄 설명 */
 .maker-products li strong{display:block;font-weight:850;letter-spacing:-.025em}
 .maker-products li span{display:block;margin-top:.2rem;color:var(--muted);font-size:.9rem;font-weight:600;line-height:1.5;letter-spacing:-.01em}
+
+/* 상담 CTA 위계: 상담·견적 요청(주) / 카카오톡 1:1 상담(보조 텍스트 링크) */
+.consult-card .consult-primary{width:100%;text-align:center}
+.kakao-sub-link{margin:.7rem 0 0;text-align:center;font-size:.88rem;line-height:1.5}
+.kakao-sub-link a{color:#2b5734;font-weight:750;text-underline-offset:.22em}
+.sample-cta .kakao-sub-link{margin-top:.75rem;text-align:left}
+.sample-cta .kakao-sub-link a{color:#dcebd8}
+@media(max-width:768px){
+  .mobile-cta-bar{grid-template-columns:1.5fr 1fr;align-items:center}
+  .mobile-cta-bar .mobile-cta-call{min-height:48px;background:var(--green);color:#182619;font-size:.98rem;font-weight:850}
+  .mobile-cta-bar .mobile-cta-kakao{min-height:44px;padding:0 .3rem;background:transparent;border:1px solid #5f7a63;color:#e6f0e3;font-size:.86rem;font-weight:750}
+  .mobile-cta-bar .mobile-cta-kakao:hover{background:#1b2b20}
+}
+
+@media(max-width:480px){
+  .chan-grid{grid-template-columns:1fr}
+  .quote-form .choice{min-width:0}
+}
