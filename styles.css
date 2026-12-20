@@ -465,3 +465,7 @@ details.faq-item{max-width:none;margin:0;padding:0;border:1px solid #d3dfcf;bord
   .flow-section,.flow-step,.flow-num,.flow-branch span,.flow-schedule,.flow-case,.case-step,.case-parts span,.case-result-chip,.flow-arrow::before,.flow-arrow::after{-webkit-print-color-adjust:exact;print-color-adjust:exact}
   .flow-step,.case-step,.flow-case{break-inside:avoid}
 }
+
+/* 히어로 제목 로테이션 (6초 간격, 제목 텍스트만 페이드) */
+@media(prefers-reduced-motion:no-preference){.hero h1.hero-headline{transition:opacity .26s ease}}
+.hero h1.hero-headline.is-fading{opacity:0}
