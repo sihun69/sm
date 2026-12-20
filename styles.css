@@ -408,6 +408,7 @@ details.faq-item{max-width:none;margin:0;padding:0;border:1px solid #d3dfcf;bord
 @media(max-width:768px){
  body{padding-bottom:0}
  footer{padding-bottom:calc(5rem + env(safe-area-inset-bottom))}
+ .footer-legal{padding-right:3rem}
  .mobile-cta-bar{display:grid;grid-template-columns:1fr 1fr;gap:.55rem;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:.55rem .75rem calc(.55rem + env(safe-area-inset-bottom));background:#101a15f5;border-top:1px solid #304034;box-shadow:0 -8px 24px #0b130e2e;backdrop-filter:blur(8px)}
  .mobile-cta-bar a{display:inline-flex;align-items:center;justify-content:center;gap:.35rem;min-height:48px;border-radius:12px;font-size:.98rem;font-weight:800;letter-spacing:-.02em;line-height:1.2;text-decoration:none}
  .mobile-cta-call{background:var(--green);color:#182619}
