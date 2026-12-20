@@ -1,0 +1,87 @@
+/* 업종별 홍보 페이지 공용 스타일 (2026-12-20) — styles.css 디자인 시스템 위에 얹는 페이지 전용 스타일 */
+
+/* 히어로: 왼쪽 문구 + 오른쪽 추천 화풍 미리보기 */
+.ind-hero .hero-layout{align-items:center}
+.ind-hero-aside{min-width:0}
+.ind-hero-styles-title{margin:0 0 .6rem;font-size:.96rem;font-weight:850;color:var(--green);letter-spacing:.01em;line-height:1.4}
+.ind-hero-styles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.7rem}
+.ind-hero-styles.cols-4{grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem}
+.ind-hero-style{margin:0;position:relative;min-width:0;border-radius:16px;overflow:hidden;border:1px solid #3a523f;background:#16251c}
+.ind-hero-style img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block}
+.ind-hero-style figcaption{position:absolute;left:0;right:0;bottom:0;padding:1.25rem .3rem .45rem;background:linear-gradient(180deg,transparent,#0b130e 72%);color:#f4f8f0;font-size:.86rem;font-weight:800;text-align:center;letter-spacing:-.02em;line-height:1.3}
+
+/* 이 업종의 고민 & 해결 */
+.ind-pain-section{background:#fff}
+.ind-pain-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:1.5rem}
+.ind-pain-card{min-width:0;padding:1.15rem 1.25rem;background:#f7faf4;border:1px solid #d3dfcf;border-radius:18px}
+.ind-pain-tag{display:inline-block;padding:.16rem .62rem;border-radius:99px;background:#fdf0dc;border:1px solid #efd2a5;color:#7a3b12;font-size:.86rem;font-weight:850;letter-spacing:.02em;line-height:1.5}
+.ind-pain-card h3{margin:.65rem 0 .45rem;font-size:1.16rem;line-height:1.35;letter-spacing:-.035em;color:#1d3324}
+.ind-pain-card p{color:var(--muted);font-size:1.02rem;line-height:1.65}
+.ind-solve{margin-top:1.1rem;padding:clamp(1.15rem,2.8vw,1.8rem);border-radius:22px;background:var(--dark);color:#eef7ea}
+.ind-solve-tag{display:inline-block;padding:.2rem .7rem;border-radius:99px;background:var(--green);color:#1b2919;font-size:.88rem;font-weight:850;line-height:1.5}
+.ind-solve h3{margin:.7rem 0 0;font-size:clamp(1.25rem,2.4vw,1.7rem);line-height:1.32;letter-spacing:-.045em;color:#fff}
+.ind-solve-list{list-style:none;margin:1rem 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem}
+.ind-solve-list li{min-width:0;padding:.85rem .95rem;background:#16251c;border:1px solid #35463a;border-radius:14px;color:#d6e3d4;font-size:1rem;line-height:1.6}
+.ind-solve-list strong{display:block;margin-bottom:.22rem;color:var(--green);font-size:1rem;font-weight:850;letter-spacing:-.02em;line-height:1.4}
+
+/* 추천 그림 스타일 & 제작 예시 */
+.ind-style-section{background:#e8efe2}
+.ind-more-link{display:inline-block;margin-top:1rem;color:#254e2f;font-size:.98rem;font-weight:800;text-underline-offset:.22em}
+.style-grid.ind-style-grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.ind-convert{margin-top:1.7rem;padding:clamp(1.1rem,2.8vw,1.7rem);background:#fff;border:1px solid #cfdccb;border-radius:22px}
+.ind-material{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .8rem}
+.ind-material-tag{display:inline-block;padding:.2rem .7rem;border-radius:99px;background:var(--deep);color:var(--green);font-size:.88rem;font-weight:850;line-height:1.5}
+.ind-material p{margin:0;color:#1d3324;font-size:1.02rem;font-weight:800;line-height:1.5}
+.ind-material .channels{width:100%;margin:.1rem 0 0}
+.ind-convert-title{margin:1.15rem 0 0;font-size:1.16rem;font-weight:850;letter-spacing:-.035em;color:#16301f;line-height:1.35}
+.ind-convert-title small{display:inline-block;margin-left:.3rem;padding:.08rem .5rem;border-radius:99px;background:#eaf3e4;border:1px solid #c9dcc3;color:#284d31;font-size:.8rem;font-weight:800;letter-spacing:0;vertical-align:middle}
+.ind-outputs{list-style:none;margin:.9rem 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem}
+.ind-output{min-width:0;padding:.85rem .95rem .95rem;background:#f7faf4;border:1px solid #d3dfcf;border-radius:14px}
+.ind-output-num{display:inline-grid;place-items:center;width:1.7rem;height:1.7rem;border-radius:50%;background:#173a63;color:#fff;font-size:.82rem;font-weight:850;line-height:1}
+.ind-output strong{display:block;margin:.4rem 0 .2rem;font-size:1.06rem;font-weight:850;letter-spacing:-.03em;color:#16301f;line-height:1.35}
+.ind-output-desc{display:block;color:var(--muted);font-size:.95rem;line-height:1.55}
+.ind-output-note{margin:.9rem 0 0;color:#2f4436;font-size:.98rem;font-weight:650;line-height:1.6}
+.ind-case{margin-top:1.3rem;padding:clamp(1.15rem,2.8vw,1.6rem);border-radius:20px;background:var(--dark);color:#eef7ea}
+.ind-case-tag{display:inline-block;padding:.2rem .7rem;border-radius:99px;background:var(--green);color:#1b2919;font-size:.88rem;font-weight:850;line-height:1.5}
+.ind-case h3{margin:.65rem 0 .35rem;color:#fff;font-size:clamp(1.2rem,2.2vw,1.55rem);letter-spacing:-.04em;line-height:1.32}
+.ind-case p{color:#cbd8ca;font-size:1rem;line-height:1.62}
+.ind-case-links{list-style:none;margin:.9rem 0 0;padding:0;display:flex;flex-wrap:wrap;gap:.45rem .55rem}
+.ind-case-links a{display:inline-flex;align-items:center;min-height:40px;padding:.35rem .8rem;border:1px solid #4c6b54;border-radius:99px;color:#edf6e8;font-size:.92rem;font-weight:750;text-decoration:none}
+.ind-case-links a:hover{background:#2a3a2c;border-color:var(--green);color:#fff}
+.ind-case-links a:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+
+/* 다른 업종 페이지 링크 (업종 페이지 하단) */
+.ind-cross-wrap{padding:1.2rem 0 1.5rem}
+.ind-cross{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem .6rem}
+.ind-cross-title{font-size:.94rem;font-weight:800;color:#3d6044}
+.ind-cross a{display:inline-flex;align-items:center;min-height:38px;padding:.3rem .8rem;border:1px solid #c9dcc3;border-radius:99px;background:#eaf3e4;color:#284d31;font-size:.92rem;font-weight:750;text-decoration:none}
+.ind-cross a:hover{background:#dcebd4;border-color:#86b96b}
+.ind-cross a[aria-current="page"]{background:var(--deep);border-color:var(--deep);color:var(--green)}
+
+/* 메인 #workflow '업종별 홍보 페이지' 링크 묶음 */
+.industry-pages-title{margin:1rem 0 .45rem;font-size:.98rem;font-weight:850;color:#244a2d}
+.industry-pages{list-style:none;display:flex;flex-wrap:wrap;gap:.42rem;padding:0;margin:0}
+.industry-pages a{display:inline-flex;align-items:center;min-height:38px;padding:.3rem .82rem;border:1px solid #9fbf96;border-radius:99px;background:#fff;color:#21482b;font-size:.95rem;font-weight:800;text-decoration:none;line-height:1.35}
+.industry-pages a:hover{background:var(--deep);border-color:var(--deep);color:var(--green)}
+.industry-pages a:focus-visible{outline:2px solid #568a34;outline-offset:2px}
+
+@media(max-width:860px){
+  .ind-pain-grid{grid-template-columns:1fr;gap:.75rem}
+  .ind-solve-list{grid-template-columns:1fr;gap:.6rem}
+  .ind-outputs{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:700px){
+  .style-grid.ind-style-grid-3{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:560px){
+  .ind-hero-styles{gap:.45rem}
+  .ind-hero-styles.cols-4{gap:.5rem}
+  .ind-hero-style figcaption{padding:1rem .15rem .4rem;font-size:.82rem}
+}
+@media(max-width:480px){
+  .ind-hero-style figcaption{font-size:.8rem}
+  .ind-outputs{grid-template-columns:1fr}
+  .ind-pain-card p{font-size:1rem}
+  .ind-output-desc{font-size:.96rem}
+  .ind-cross a,.industry-pages a{font-size:.95rem}
+}
