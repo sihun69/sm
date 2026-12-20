@@ -490,7 +490,7 @@ details.faq-item{max-width:none;margin:0;padding:0;border:1px solid #d3dfcf;bord
 .maker-products li strong{display:block;font-weight:850;letter-spacing:-.025em}
 .maker-products li span{display:block;margin-top:.2rem;color:var(--muted);font-size:.9rem;font-weight:600;line-height:1.5;letter-spacing:-.01em}
 
-/* 상담 CTA 위계: 상담·견적 요청(주) / 카카오톡 1:1 상담(보조 텍스트 링크) */
+/* 상담 CTA 위계: 상담 요청(주) / 카카오톡 1:1 상담(보조 텍스트 링크) */
 .consult-card .consult-primary{width:100%;text-align:center}
 .kakao-sub-link{margin:.7rem 0 0;text-align:center;font-size:.88rem;line-height:1.5}
 .kakao-sub-link a{color:#2b5734;font-weight:750;text-underline-offset:.22em}
@@ -513,3 +513,12 @@ details.faq-item{max-width:none;margin:0;padding:0;border:1px solid #d3dfcf;bord
 .form-hint-title{margin:0 0 .28rem;font-size:.94rem;font-weight:750;color:#2c4a34;line-height:1.45}
 .form-hint-list{list-style:none;display:flex;flex-wrap:wrap;gap:.28rem .45rem;margin:0;padding:0}
 .form-hint-list li{padding:.18rem .55rem;border:1px solid #d3e0d0;border-radius:99px;background:#f5f9f2;color:#41594a;font-size:.84rem;font-weight:600;line-height:1.45}
+
+/* 새 소식·사례 받기 밴드 (sample-cta 스타일 재사용) */
+.news-section{padding-top:0}
+.news-section .sample-cta{margin-top:0}
+
+/* 상담 카드: 머리 행·주 버튼 제거 후 카카오톡 1:1 상담 링크만 남은 카드 여백 */
+.consult-card{padding:clamp(.95rem,2.4vw,1.35rem)}
+.consult-card .consult-kakao{margin-top:0}
+.consult-card .consult-kakao a{display:inline-block;padding:.35rem .25rem}
