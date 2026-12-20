@@ -762,3 +762,54 @@ footer{font-size:.97rem}
 .shorts h3{font-size:1.1rem}
 .shorts p{font-size:.98rem}
 .story-link strong{font-size:1.26rem}
+
+/* 가격 섹션: 일반 대행 시장가격 비교 아코디언 (2026-12-20) */
+details.market-accordion{max-width:none;margin-top:1.1rem;padding:0;border:1px solid #cfdccb;border-radius:18px;background:#f7faf4;overflow:hidden}
+.market-accordion>summary{display:flex;align-items:center;justify-content:space-between;gap:.6rem 1rem;flex-wrap:wrap;padding:1rem 1.15rem;font-weight:800;font-size:1.05rem;line-height:1.45;color:#234a2c;list-style:none;cursor:pointer}
+.market-accordion>summary::-webkit-details-marker{display:none}
+.market-accordion>summary::after{content:"+";font-size:1.35rem;line-height:1;color:#2f5b38;margin-left:auto;flex:none}
+.market-accordion[open]>summary::after{content:"–"}
+.market-accordion>summary:hover{background:#eef5e9}
+.market-accordion[open]>summary{border-bottom:1px solid #dbe5d7}
+.market-body{padding:1.05rem 1.15rem 1.2rem;background:#fff}
+.market-title{margin:0;font-size:clamp(1.14rem,2vw,1.34rem);font-weight:850;letter-spacing:-.035em;color:#16301f;line-height:1.35}
+.market-lead{margin:.45rem 0 0;color:var(--muted);font-size:.97rem;line-height:1.65}
+.market-table-wrap{margin-top:.9rem;border:1px solid #d3dfcf;border-radius:14px;overflow:hidden}
+.market-table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:.97rem}
+.market-table thead th{padding:.65rem .8rem;background:#eaf3e4;color:#244a2d;font-size:.9rem;font-weight:800;text-align:left;line-height:1.4;border-bottom:1px solid #cfdccb}
+.market-table thead th:first-child{width:25%}
+.market-table thead th:nth-child(2){width:30%}
+.market-table thead th:nth-child(3){width:45%}
+.market-table tbody th,.market-table tbody td{padding:.78rem .8rem;text-align:left;vertical-align:top;border-bottom:1px solid #e2eadd;line-height:1.5}
+.market-table tbody tr:last-child th,.market-table tbody tr:last-child td{border-bottom:0}
+.market-table tbody th{font-weight:800;color:#1d3324}
+.market-table tbody th span{display:block;margin-top:.15rem;color:var(--muted);font-size:.86rem;font-weight:700}
+.market-table tbody td strong{font-weight:850;color:#16301f;letter-spacing:-.02em}
+.market-table .market-sub{display:block;margin-top:.24rem;color:var(--muted);font-size:.86rem;font-weight:650;line-height:1.5}
+.market-table .market-muted{color:#8a9a8e}
+.market-table tr.market-row-ours th,.market-table tr.market-row-ours td{background:#152318;color:#f0f7eb;border-bottom:0}
+.market-table tr.market-row-ours th{color:var(--green)}
+.market-table tr.market-row-ours th span{color:#b7c9b5}
+.market-table tr.market-row-ours td strong{color:var(--green)}
+.market-table tr.market-row-ours .market-sub{color:#c5d2c3}
+.market-basis{margin:.85rem 0 0;color:var(--muted);font-size:.9rem;line-height:1.6}
+@media(max-width:640px){
+  .market-accordion>summary{padding:.9rem 1rem;font-size:1rem}
+  .market-body{padding:.9rem .85rem 1rem}
+  .market-table-wrap{border:0;border-radius:0;overflow:visible}
+  .market-table{font-size:1rem}
+  .market-table,.market-table tbody,.market-table tr,.market-table th,.market-table td{display:block;width:100%}
+  .market-table thead{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+  .market-table tbody{display:grid;gap:.6rem}
+  .market-table tbody tr{border:1px solid #d3dfcf;border-radius:12px;overflow:hidden;background:#fff}
+  .market-table tbody th{padding:.55rem .8rem;background:#eaf3e4;border-bottom:1px solid #dbe5d7}
+  .market-table tbody th span{display:inline;margin:0 0 0 .35rem}
+  .market-table tbody td{padding:.58rem .8rem;border-bottom:1px solid #e7eee3}
+  .market-table tbody tr td:last-child{border-bottom:0}
+  .market-table tbody td::before{content:attr(data-label);display:block;margin-bottom:.12rem;color:var(--muted);font-size:.82rem;font-weight:750;line-height:1.4}
+  .market-table tr.market-row-ours{border-color:var(--deep)}
+  .market-table tr.market-row-ours th{background:var(--deep);border-bottom-color:#3a5a42}
+  .market-table tr.market-row-ours th span{color:#d6e5d2}
+  .market-table tr.market-row-ours td{border-bottom-color:#2c4434}
+  .market-table tr.market-row-ours td::before{color:#a9c2a7}
+}
