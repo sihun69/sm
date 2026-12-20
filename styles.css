@@ -592,3 +592,172 @@ details.faq-item{max-width:none;margin:0;padding:0;border:1px solid #d3dfcf;bord
   .style-option-list span{font-size:.96rem}
   .style-voice-note{font-size:.9rem}
 }
+
+/* ===== 2026-12-20 종합 개선: 109 스타일 벽 · 글씨 확대 · ↑↓ 버튼 · 완료 팝업 · 히어로 진행 점 ===== */
+
+/* 1) 109가지 그림 스타일 썸네일 벽 (4장 스프라이트: 11열 × 3행/2행, 셀 164×182 안 160×178 그림) */
+.style-wall-head{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem .7rem;margin:1.6rem 0 0}
+.style-wall-head strong{font-size:1.14rem;font-weight:850;letter-spacing:-.035em;color:#17331f;line-height:1.3}
+.style-wall-count{display:inline-block;padding:.16rem .66rem;border-radius:99px;background:var(--deep);color:var(--green);font-size:.92rem;font-weight:850;letter-spacing:-.01em;line-height:1.45}
+.style-wall{list-style:none;margin:.85rem 0 0;padding:0;display:grid;grid-template-columns:repeat(11,minmax(0,1fr));gap:8px}
+.style-tile{position:relative;min-width:0;aspect-ratio:164/182;border-radius:10px;border:1px solid #cfdccb;background-color:#e8efe2;background-repeat:no-repeat;background-size:calc(100% * var(--cols)) calc(100% * var(--rows));background-position:var(--x) var(--y);overflow:hidden}
+.sheet-1,.sheet-2,.sheet-3{--cols:11;--rows:3}
+.sheet-4{--cols:11;--rows:2}
+.style-wall.is-ready .sheet-1{background-image:url("assets/styles/wall-1.jpg")}
+.style-wall.is-ready .sheet-2{background-image:url("assets/styles/wall-2.jpg")}
+.style-wall.is-ready .sheet-3{background-image:url("assets/styles/wall-3.jpg")}
+.style-wall.is-ready .sheet-4{background-image:url("assets/styles/wall-4.jpg")}
+.style-wall-note{margin:.75rem 0 0;color:var(--muted);font-size:.96rem;line-height:1.55}
+@media(max-width:1020px){.style-wall{grid-template-columns:repeat(10,minmax(0,1fr));gap:7px}}
+@media(max-width:860px){.style-wall{grid-template-columns:repeat(8,minmax(0,1fr));gap:6px}}
+@media(max-width:640px){.style-wall{grid-template-columns:repeat(6,minmax(0,1fr));gap:5px}}
+@media(max-width:480px){.style-wall{grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}.style-tile{border-radius:8px}.style-wall-head strong{font-size:1.08rem}}
+
+/* 5) 메인 상단 홍보 문구 진행 점 (● ○ ○) */
+.hero-dots{display:flex;align-items:center;gap:.1rem;margin:.75rem 0 0 -.4rem}
+.hero-dots button{display:grid;place-items:center;width:32px;height:32px;padding:0;border:0;border-radius:50%;background:transparent;cursor:pointer}
+.hero-dots button::before{content:"";width:11px;height:11px;border-radius:50%;border:2px solid #8fa893;background:transparent;transition:background-color .2s ease,border-color .2s ease,transform .2s ease}
+.hero-dots button[aria-pressed="true"]::before{background:var(--green);border-color:var(--green);transform:scale(1.2)}
+.hero-dots button:hover::before{border-color:var(--green)}
+.hero-dots button:focus-visible{outline:2px solid var(--green);outline-offset:0}
+@media(prefers-reduced-motion:reduce){.hero-dots button::before{transition:none}}
+
+/* 3) 가장 위로(↑) · 가장 아래로(↓) 플로팅 이동 버튼 */
+.scroll-fabs{position:fixed;right:clamp(.7rem,1.6vw,1.15rem);bottom:1.15rem;z-index:75;display:grid;gap:.5rem}
+.scroll-fab{display:grid;place-items:center;width:46px;height:46px;padding:0;border:1px solid #3f5945;border-radius:14px;background:#101a15e6;color:var(--green);font:inherit;font-size:1.35rem;font-weight:800;line-height:1;cursor:pointer;box-shadow:0 8px 22px #0b150f40;transition:background-color .18s ease,transform .18s ease}
+.scroll-fab:hover{background:#1c3524;border-color:var(--green)}
+.scroll-fab:active{transform:scale(.95)}
+.scroll-fab:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+@media(max-width:768px){.scroll-fabs{right:.65rem;bottom:calc(84px + env(safe-area-inset-bottom));gap:.45rem}.scroll-fab{width:44px;height:44px;border-radius:13px;font-size:1.28rem}}
+@media(prefers-reduced-motion:reduce){.scroll-fab{transition:none}}
+
+/* 2) 상담 요청 완료 한글 팝업 (토스트) */
+.sent-popup{position:fixed;left:50%;bottom:1.4rem;z-index:95;display:flex;align-items:center;gap:.8rem;width:min(calc(100% - 2rem),27rem);padding:.9rem .95rem;border-radius:16px;border:1px solid #44624b;background:#101a15f7;color:#f2f8ee;box-shadow:0 18px 46px #0b150f66;backdrop-filter:blur(6px);opacity:0;transform:translate(-50%,14px);pointer-events:none;transition:opacity .22s ease,transform .22s ease}
+.sent-popup[hidden]{display:none}
+.sent-popup.is-open{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+.sent-popup-icon{flex:none;display:grid;place-items:center;width:2.35rem;height:2.35rem;border-radius:50%;background:var(--green);color:#182619;font-size:1.2rem;font-weight:900;line-height:1}
+.sent-popup-body{flex:1;min-width:0}
+.sent-popup-body strong{display:block;font-size:1.08rem;font-weight:850;letter-spacing:-.03em;line-height:1.35;color:#fff}
+.sent-popup-body p{margin:.16rem 0 0;color:#d3e2d0;font-size:.95rem;line-height:1.5}
+.sent-popup-close{flex:none;display:grid;place-items:center;width:2.5rem;height:2.5rem;border:1px solid #4a6650;border-radius:10px;background:#1a2b20;color:#e8f3e4;font:inherit;font-size:1.35rem;line-height:1;cursor:pointer}
+.sent-popup-close:hover{background:#273c2d}
+.sent-popup-close:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+@media(max-width:768px){.sent-popup{left:.6rem;right:3.75rem;bottom:calc(86px + env(safe-area-inset-bottom));width:auto;transform:translateY(14px);padding:.8rem .8rem}.sent-popup.is-open{transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.sent-popup{transition:none}}
+.sent-note,.sent-note:target{display:none}
+
+/* 4) 전체 글씨 확대 — 본문·카드 15.5~17px, 도식·표·칩·패널 내부 최소 14px */
+.eyebrow{font-size:.94rem}
+.navlinks{font-size:.95rem}
+.nav-cta{font-size:.92rem}
+.hero-caption{font-size:.95rem}
+.hero-call-note{font-size:1rem}
+.hero-media-cta{font-size:.92rem}
+.call-note{font-size:1rem}
+.intro{font-size:1.08rem}
+.offer-note{font-size:.96rem}
+.channels li{font-size:.95rem;padding:.3rem .8rem}
+.deliver b span{font-size:1.08rem}
+.deliver h3{font-size:1.16rem}
+.deliver p{font-size:1rem}
+.feature-desc{font-size:1.06rem}
+.feature-note{font-size:.96rem}
+.proof-kind{font-size:1.18rem}
+.proof-kind small{font-size:.92rem}
+.preview-copy strong{font-size:clamp(1rem,1.5vw,1.25rem)}
+.preview-copy span{font-size:.97rem}
+.preview-copy b:not(.card-action){font-size:.95rem}
+.preview-copy .preview-label{font-size:.92rem}
+.card-action{font-size:.95rem}
+.reading-card .preview-copy strong{font-size:clamp(1.06rem,1.8vw,1.32rem)}
+.short-spread-badge{font-size:.92rem}
+.short-spread-lead{font-size:1.02rem}
+.short-spread-note{font-size:.96rem}
+.short-channel-name{font-size:.95rem}
+.short-channel-caption{font-size:.95rem}
+.short-channel-watch{font-size:.92rem}
+.short-index-title{font-size:1rem}
+.short-index-title b{font-size:.9rem}
+.short-index-links a{font-size:.9rem}
+.link-accordion>summary{font-size:1.05rem}
+.acc-count{font-size:.9rem}
+.social-heading p{font-size:1rem}
+.social-grid strong{font-size:.98rem}
+.social-grid span{font-size:.875rem}
+.social-grid .card-action{font-size:.875rem}
+.channel-card .preview-copy strong{font-size:.98rem}
+.social-grid .channel-post .channel-post-label{font-size:.92rem}
+.term-tag{font-size:.9rem}
+.term-card h4{font-size:1.1rem}
+.term-card p{font-size:1rem}
+.price-desc{font-size:1.06rem}
+.price-sub{font-size:.97rem}
+.price-order{font-size:1rem}
+.price-tax{font-size:1rem}
+.maker-products-title{font-size:.95rem}
+.maker-products li{font-size:1.08rem}
+.maker-products li span{font-size:.97rem}
+.industry-title{font-size:1.02rem}
+.industry-chips li{font-size:.95rem}
+.industry-note{font-size:.97rem}
+.material-box h3{font-size:1.18rem}
+.material-box p{font-size:1rem}
+.faq-item>summary{font-size:1.08rem}
+.faq-item>p{font-size:1.04rem}
+.quote-form label{font-size:.96rem}
+.quote-form .form-intro{font-size:1rem}
+.quote-form legend{font-size:.95rem}
+.quote-form .choice{font-size:.97rem}
+.quote-form input[type=text],.quote-form textarea{font-size:1.02rem}
+.form-note{font-size:.95rem}
+.form-hint-title{font-size:.99rem}
+.form-hint-list li{font-size:.9rem}
+.form-more>summary,.privacy-more>summary{font-size:1rem}
+.privacy-body li{font-size:.95rem}
+.quote-form label.consent{font-size:.95rem}
+.footer-legal{font-size:.9rem}
+footer{font-size:.97rem}
+.footer-contact{font-size:.95rem}
+.style-chips li{font-size:.95rem}
+.style-option-label{font-size:.92rem}
+.style-option h3{font-size:1.2rem}
+.style-option-lead{font-size:1rem}
+.style-option-list strong{font-size:1rem}
+.style-option-list span{font-size:.98rem}
+.style-voice-note{font-size:.92rem}
+.sample-cta p{font-size:1.05rem}
+.sample-links{font-size:1rem}
+.kakao-sub-link{font-size:.92rem}
+
+/* 4·6) 제작 흐름 도식·사례 칩 글씨 확대와 4단계 문구 */
+.flow-board{--flow-gap:1.8rem}
+.flow-step{padding-left:.6rem;padding-right:.6rem}
+.flow-num{width:1.95rem;height:1.95rem;font-size:.95rem}
+.flow-step h3{font-size:1.06rem}
+.flow-step p{font-size:.95rem;line-height:1.55}
+.flow-step .flow-opt{display:block;color:#1d5596;font-weight:800}
+.flow-step .flow-posts{font-size:1rem}
+.flow-step .flow-channels-extra{font-size:.9rem}
+.flow-step .flow-month-caption{font-size:.9rem}
+.flow-branch{gap:.28rem}
+.flow-branch span{font-size:.875rem;padding:.25rem .05rem;white-space:normal}
+.flow-schedule{font-size:1rem}
+.case-step>strong{font-size:.95rem}
+.case-value{font-size:1.08rem}
+.case-value-sub{font-size:.875rem}
+.case-step .case-note{font-size:.9rem}
+.case-parts span{font-size:.875rem;white-space:normal}
+.case-result-chip{font-size:1rem}
+.case-note-line{font-size:1rem}
+@media(max-width:1000px){.flow-board{--flow-gap:1.9rem}}
+/* sample 페이지 도식·링크 칩 */
+.flow-steps h3{font-size:1.08rem}
+.flow-steps p{font-size:1rem}
+.flow-steps b{font-size:1rem}
+.share-rows b{font-size:1rem}
+.share-links a{font-size:.9rem}
+.disclaimer{font-size:1rem}
+.sample-label{font-size:.98rem}
+.shorts h3{font-size:1.1rem}
+.shorts p{font-size:.98rem}
+.story-link strong{font-size:1.26rem}
