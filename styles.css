@@ -848,9 +848,15 @@ details.market-accordion{max-width:none;margin-top:1.1rem;padding:0;border:1px s
 .hero .hero-sub strong{color:var(--green);font-weight:800}
 @media(max-width:550px){.hero .hero-sub{font-size:1rem;line-height:1.6}}
 /* 2026-12-25 — 히어로 URL 안내 블록: 홈페이지·상품 URL만 주시면 1세트 콘텐츠 작성·배포 */
-.hero .hero-url-note{margin-top:.7rem;max-width:39rem;padding:.7rem .95rem;border:1px solid #3a523f;border-left:4px solid var(--green);border-radius:0 12px 12px 0;background:#16251c;color:#dcebd8;font-size:clamp(.96rem,1.2vw,1.05rem);font-weight:700;line-height:1.6;letter-spacing:-.01em}
+.hero .hero-url-note{margin-top:.5rem;max-width:39rem;padding:.55rem .9rem;border:1px solid #3a523f;border-left:4px solid var(--green);border-radius:0 12px 12px 0;background:#16251c;color:#dcebd8;font-size:clamp(.96rem,1.2vw,1.05rem);font-weight:700;line-height:1.6;letter-spacing:-.01em}
 .hero .hero-url-note strong{color:var(--green);font-weight:800}
 @media(max-width:550px){.hero .hero-url-note{font-size:.95rem;line-height:1.55}}
+/* 2026-12-25 — 히어로 제목 교체(한 번 쓰고 묻히는 홍보, 이제 끝내세요.) span 강조 + 첫 화면(945px) 안에 캡션까지 들어오게 간격 정리 */
+.hero h1.hero-headline span{color:var(--green)}
+.hero .lede{margin-top:1.15rem}
+.hero .actions{margin-top:1.35rem}
+.hero .hero-call-note{margin-top:.8rem}
+.hero .hero-caption{margin-top:.55rem}
 /* 2026-12-25 — 월 4세트 이상(대량·맞춤 운영) 별도 문의 안내 */
 .price-more{margin:.9rem 0 0;padding:.8rem 1.05rem;border:1px solid #c9d9c6;border-left:4px solid #64885c;border-radius:0 12px 12px 0;background:#f7faf4;color:#2f4436;font-size:1rem;font-weight:700;line-height:1.65}
 .price-more strong{color:#1f3a26;font-weight:800}
