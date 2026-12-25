@@ -842,3 +842,11 @@ details.market-accordion{max-width:none;margin-top:1.1rem;padding:0;border:1px s
 .year-cta-note{margin-top:.8rem;color:#c5d5c5;font-size:1rem;line-height:1.6}
 @media(max-width:960px){.year-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.year-steps{grid-template-columns:1fr}}
 @media(max-width:420px){.year-grid{gap:.65rem}.year-card{padding:1rem .9rem;border-radius:16px}.year-label{font-size:1rem}.year-num{font-size:2.35rem}.year-step{padding:1rem 1rem 1.05rem}.year-cta-note{font-size:.95rem}}
+
+/* 2026-12-25 — 히어로 서브 헤드라인: 지속적인 콘텐츠 발행으로 기업 브랜드를 쌓고, 신문 기사뿐 아니라 유튜브·숏츠·블로그·SNS까지 함께 확산 */
+.hero .hero-sub{margin-top:.95rem;max-width:39rem;color:#e6f1e2;font-size:clamp(1.02rem,1.35vw,1.15rem);font-weight:700;line-height:1.65;letter-spacing:-.01em}
+.hero .hero-sub strong{color:var(--green);font-weight:800}
+@media(max-width:550px){.hero .hero-sub{font-size:1rem;line-height:1.6}}
+/* 2026-12-25 — 월 4세트 이상(대량·맞춤 운영) 별도 문의 안내 */
+.price-more{margin:.9rem 0 0;padding:.8rem 1.05rem;border:1px solid #c9d9c6;border-left:4px solid #64885c;border-radius:0 12px 12px 0;background:#f7faf4;color:#2f4436;font-size:1rem;font-weight:700;line-height:1.65}
+.price-more strong{color:#1f3a26;font-weight:800}
