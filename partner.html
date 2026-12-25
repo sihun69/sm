@@ -4,7 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#101a15">
 <meta name="description" content="휘운랩 숏츠메이커 비공개 파트너 전용 안내 — 공식 파트너 등록 및 약정서.">
 <title>휘운랩 · 공식 파트너 등록 및 약정서 | 휘운랩 숏츠메이커</title>
@@ -365,7 +364,7 @@ a{color:inherit}
       <input type="hidden" name="_subject" id="fs-subject" value="[휘운랩 파트너 신청]">
       <input type="hidden" name="_template" value="table">
       <input type="hidden" name="_captcha" value="false">
-      <input type="hidden" name="_next" value="https://sihun69.github.io/sm/partner.html?sent=1">
+      <input type="hidden" name="_next" value="https://sihun69.github.io/sm/partner.html#sent">
       <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
       <input type="hidden" name="약정일" id="h-contract-date" value="">
       <input type="hidden" name="신청일" id="h-apply-date" value="">
@@ -768,7 +767,7 @@ a{color:inherit}
     if(submitBtn){ submitBtn.disabled = true; submitBtn.textContent = '신청 접수 완료'; }
     setNote('파트너 신청이 접수되었습니다. 이제 <b>계약서 인쇄 / PDF 저장</b> 버튼으로 서명본 사본을 만들어 sihun69@gmail.com 으로 보내 주세요.', 'is-ok');
   }
-  if(/[?&]sent=1/.test(location.search)){
+  if(location.hash === '#sent' || /[?&]sent=1/.test(location.search)){
     showSentState();
   }
 
@@ -808,7 +807,7 @@ a{color:inherit}
     }).catch(function(err){
       var msg = String(err && err.message || '');
       if(msg.indexOf('http_') === 0 || msg === 'rejected'){
-        setNote('전송에 실패했습니다. 잠시 후 다시 시도하시거나 sihun69@gmail.com 으로 메일을 보내 주세요.', 'is-error');
+        setNote('전송에 실패했습니다(' + msg.replace(/[^a-z0-9_]/gi, '') + '). 잠시 후 다시 시도하시거나 sihun69@gmail.com 으로 메일을 보내 주세요.', 'is-error');
         if(submitBtn) submitBtn.disabled = false;
       } else {
         form.submit();
